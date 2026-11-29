@@ -16,3 +16,21 @@ Homepage: https://github.com/BadAimWeeb/cat4igp
 Description: WireGuard mesh network client
  Client daemon and command-line interface for cat4igp mesh networks.
 
+Package: cat4igp-client
+Architecture: arm64
+Version: 0.1.1-1
+Priority: optional
+Section: net
+Maintainer: BadAimWeeb <badaimweeb@protonmail.com>
+Installed-Size: 14958
+Depends: libc6 (>= 2.39), libgcc-s1 (>= 4.2), ca-certificates, nftables
+Filename: pool/arm64/cat4igp-client_0.1.1-1_arm64.deb
+Size: 4171188
+MD5sum: 83560a289c6216021142177b6b603b55
+SHA1: 04a1cfdc3a1464b674ed27ecc7e7b58ed55a0717
+SHA256: 241f46ba0cbebbb19ec529e55240446f73dcc3e620a963328145753f1bbbe81a
+SHA512: 015b8c69707adba72b203be0387506361b46ef319def224e4fb46973c0517b59be083584637240e5070a84e9b0557dff60efaa8eeb3316687ad19de9dbe91c29
+Homepage: https://github.com/BadAimWeeb/cat4igp
+Description: WireGuard mesh network client
+ Client daemon and command-line interface for cat4igp mesh networks.
+
