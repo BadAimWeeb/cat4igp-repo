@@ -4,41 +4,41 @@ Hash: SHA512
 Architectures: amd64 arm64 riscv64
 Codename: trixie
 Components: main
-Date: Thu, 03 Dec 2026 17:06:37 +0000
+Date: Fri, 04 Dec 2026 04:41:37 +0000
 Origin: CAT4IGP
 Suite: trixie
 MD5Sum:
- b7983dab0693b7d1f0da9094ed0b5a07             5355 main/binary-amd64/Packages
- 78da666a4f6a008e5b04c874b0bda5f7             1665 main/binary-amd64/Packages.gz
- 3fa9f3fd0539b5c55997594a5d403136             5355 main/binary-arm64/Packages
- 7e79dd72a176ea21a77a7bef42121b8c             1654 main/binary-arm64/Packages.gz
- c37145a03b1571a980214bee46a71719             5397 main/binary-riscv64/Packages
- 1723633bf44de9be1c1c125417440a43             1666 main/binary-riscv64/Packages.gz
+ 13c78bea683c94d1d8ea381f4b22cf58             6120 main/binary-amd64/Packages
+ 8aa794598b40a1f9af6aa92a992b607f             1852 main/binary-amd64/Packages.gz
+ 6329fe80fc99ae519e48928db13c8cb7             6120 main/binary-arm64/Packages
+ 02d39b28436877f1c533e943900bf622             1841 main/binary-arm64/Packages.gz
+ ba8c4444551c44be724e373d1a01d5b0             6168 main/binary-riscv64/Packages
+ c340bf6230db0bf4114dfb2ce9a648c3             1849 main/binary-riscv64/Packages.gz
 SHA1:
- 5277e1d362bbc60eaef39aac2bdbaf2e2aafcaa0             5355 main/binary-amd64/Packages
- ded77bcec5161d6dcba9dadcd50d7b947815abe2             1665 main/binary-amd64/Packages.gz
- 1a47b92a2f986ec1b0608e48ddf691210c60e9e7             5355 main/binary-arm64/Packages
- bc93732d42acad51c433643426fe2428863c0b17             1654 main/binary-arm64/Packages.gz
- 3d0c24ed8cceb7877581140195e8203c1d0e2e12             5397 main/binary-riscv64/Packages
- 31bf0fa2953db78b71693fa04002567df8c32d3a             1666 main/binary-riscv64/Packages.gz
+ 927ee6358a9e50f1654d5966f5b91ebf040be574             6120 main/binary-amd64/Packages
+ d5fee4b7f290bdc2c153007c62bb5a15ca589bb5             1852 main/binary-amd64/Packages.gz
+ 365b556b53494837ce827d95970832befb3c7de1             6120 main/binary-arm64/Packages
+ 73decf1d05e246c17ac62f029bef602e183b7d25             1841 main/binary-arm64/Packages.gz
+ 9100aed41dc922a0396f92117ef4b1f06c25e725             6168 main/binary-riscv64/Packages
+ 6273eedb0828f278f2a3b39b8f39dd6f26ae3645             1849 main/binary-riscv64/Packages.gz
 SHA256:
- 42575fbdf27bb8c304844bfa7f296b74bb1f3221ffcb0bad0e4680b13bdbadc9             5355 main/binary-amd64/Packages
- be12426c69dda5466ec69b8a6572d7c5ee2347b988aa36532cd5bb8dc44a7aa6             1665 main/binary-amd64/Packages.gz
- 201d8c6edc4af83e3a61f1c615df2a3c92677ede945852ae64a939644a331dc6             5355 main/binary-arm64/Packages
- a17b9d5193022e8e8a21c4c0431e9f5531af60087d652030670394f7795ab225             1654 main/binary-arm64/Packages.gz
- bce5f2f12190ebbf9c4cde4fab902cba0eca544d2e0d0c5c752b3c248a80daed             5397 main/binary-riscv64/Packages
- d416d2bcafaec5d817ff49377a6792aba1f4b8900d10fc99381514bfb476b650             1666 main/binary-riscv64/Packages.gz
+ c99a98f72d468d4226fb56bb4a77c259d1ed7d077e3c9ce1c6ed54b1a6976bda             6120 main/binary-amd64/Packages
+ 1f4f1edca998ab5ee1bbfc40abebaa57f6419599fa7108e71408037a040d80e6             1852 main/binary-amd64/Packages.gz
+ dc2248e16e28815ad80bb12e1143271cd1c9cad421a6d538e46fe8af25e41e0f             6120 main/binary-arm64/Packages
+ 47c53f9458fc64ad6158c6e1d173bd52a950337cb956b625c2a7752167963197             1841 main/binary-arm64/Packages.gz
+ 16523406498bdb7f2e3913c4aea46ab1459de133192b581ebc7ece66a9012123             6168 main/binary-riscv64/Packages
+ 3d11048a22df035eecb016ded4f1b9e25ea45ee58ff4ca020ba16dec0c24c39e             1849 main/binary-riscv64/Packages.gz
 SHA512:
- 45e2aea76e030614aa732879afe839b79d3a8464389c5ae3f7308f2201b7b29f5779fd5f71d2186b58e721ea066ae0b7e778f0db8684ddde43172a8033b14f7e             5355 main/binary-amd64/Packages
- c00532694ccbd5c05f3af772ff0cf259b2df1a0df52cce45508cc33089cc13209dd1fe1933012c8bdf611276e31877baa6c0d6508f5bad21959dd1c6dcd6ac5b             1665 main/binary-amd64/Packages.gz
- f5fb988b5bde10e23a90b223bdc65f2f060c8040a3be098ccb87a894d45c953c2e9caef48c5e354c8427f583bb854c6801d0c3e467c0db844cb3ed8990357674             5355 main/binary-arm64/Packages
- 8d8f6c7a2f26e06746f5d2b364b94696dc4c1084baf05f8853ba84aa9ef875a2c8049b828352d81f83b5583f7cb342b037509515141f2ce0a3b5eef1960ab563             1654 main/binary-arm64/Packages.gz
- f6682a5941a2dce0718cba0b4028a2b1e72824f83bc3dcb467a81c400a0a1beab3d5d7033a0b0068af9ea79661a8c195f37f7f6c68bfde05d07842e4ae82a7b4             5397 main/binary-riscv64/Packages
- ecc02f1dff2f3a556c526d82766e4ac47eff673a721a01ca209c73290415469f30ecacc3d278bc9c5a538e9609a0eb6772baa4ef1bdc08fa16f8755c1f119d0b             1666 main/binary-riscv64/Packages.gz
+ 2191362213d1a0c60d80a0d05ebabffebd4e3be2b939864e0e6b5febb85a84269dd5bb5aa22fcb2ac93ad3c4b47273828ca2504c7a9022db0e81a04002f8d397             6120 main/binary-amd64/Packages
+ 4c8fe28c7a796104f86f71b21aa0fc0e94610b2e54138d8f807334d0e4a569305abae9dc7a494edab14fe25fe68cbbef62e7b3587d3efdbb64018086e07b1e13             1852 main/binary-amd64/Packages.gz
+ 6cc84495c163fed23d7bc6e60aa944fb452622e0cc2482cb1dc02ff3164b16c651cdee4abe915603969ace7cba8a754862a042698de58aa5702de120c7c78f1b             6120 main/binary-arm64/Packages
+ 8077e048e3fb6e537c5847ec0f3343e56afe48cd278256851184dc021bace9fb36060fafd33d2350fde80cbdc2cd7ddf9fd98fc230bae8eaf491a216ec4a3a78             1841 main/binary-arm64/Packages.gz
+ 22fe9546e69229bb849fec8d87564000edbe339d251f6665e37cda2e6cbb574b4abcfc5a0b733126442802be7f1e678145c75c925ed713bcccd189304a4784dd             6168 main/binary-riscv64/Packages
+ d8a519b2e89c2bb6ff32c8ed3bcb72218b8456940417603d44614ffacee41639a7e0cb87dc6c4328589d8fe77394a3121da673483a2a1e3af0ad6902c7620dc8             1849 main/binary-riscv64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQQKOpKxFnWGmjhERGjjDoUy2Z566wUCaxGhnQAKCRDjDoUy2Z56
-6wRJAP0buCxUYwrbg2wSdxRn2MarrH/ts8+CsyNxEVymTTXBWwEAmBQO6Ljp+qmn
-x2a02uij4XY549Byems52j+eA6zWHgc=
-=m7UN
+iHUEARYKAB0WIQQKOpKxFnWGmjhERGjjDoUy2Z566wUCaxJEgQAKCRDjDoUy2Z56
+6x26AQCCezvPySom+Td5e9FpGfEH9BAPrtUsPa8P2+gmyJBl1QD7BHpiGjtoI7JL
+n5/biBTg08Y3nF75ZI9PA9rlbA8SQgk=
+=HKNm
 -----END PGP SIGNATURE-----
