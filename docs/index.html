@@ -33,16 +33,16 @@ SigLevel = Required
 Server = https://c4i-repo.badaimweeb.me/arch/$arch</code></pre>
     <pre><code>pacman -Syu cat4igp/cat4igp-client</code></pre>
 
-    <h2>OpenWrt 25.12.5</h2>
+    <h2>OpenWrt 25.12.x</h2>
     <p>Save the verified <a href="keys/cat4igp-openwrt.pem.pub">OpenWrt key</a> in <code>/etc/apk/keys/</code> under its original name. Put the URL matching your firmware target in <code>/etc/apk/repositories.d/cat4igp.list</code>:</p>
     <ul>
-      <li>x86/64: <a href="openwrt/25.12.5/x86_64/packages.adb"><code>https://c4i-repo.badaimweeb.me/openwrt/25.12.5/x86_64/packages.adb</code></a></li>
-      <li>armsr/armv8: <a href="openwrt/25.12.5/aarch64_generic/packages.adb"><code>https://c4i-repo.badaimweeb.me/openwrt/25.12.5/aarch64_generic/packages.adb</code></a></li>
+      <li>x86/64: <a href="openwrt/25.12.x/x86_64/packages.adb"><code>https://c4i-repo.badaimweeb.me/openwrt/25.12.x/x86_64/packages.adb</code></a></li>
+      <li>armsr/armv8: <a href="openwrt/25.12.x/aarch64_generic/packages.adb"><code>https://c4i-repo.badaimweeb.me/openwrt/25.12.x/aarch64_generic/packages.adb</code></a></li>
     </ul>
     <pre><code>apk update &amp;&amp; apk add cat4igp-client</code></pre>
 
     <h2>Portable Linux binaries</h2>
-    <p>Download v0.3.1 for <a href="portable/v0.3.1/cat4igp-client-0.3.1-x86_64-unknown-linux-musl">x86-64</a> or <a href="portable/v0.3.1/cat4igp-client-0.3.1-aarch64-unknown-linux-musl">ARM64</a>. Verify <a href="portable/v0.3.1/SHA256SUMS">SHA256SUMS</a> against its <a href="portable/v0.3.1/SHA256SUMS.asc">OpenPGP signature</a> using the verified key, then check the checksum of your download before running it.</p>
+    <p>Download v0.3.2 for <a href="portable/v0.3.2/cat4igp-client-0.3.2-x86_64-unknown-linux-musl">x86-64</a> or <a href="portable/v0.3.2/cat4igp-client-0.3.2-aarch64-unknown-linux-musl">ARM64</a>. Verify <a href="portable/v0.3.2/SHA256SUMS">SHA256SUMS</a> against its <a href="portable/v0.3.2/SHA256SUMS.asc">OpenPGP signature</a> using the verified key, then check the checksum of your download before running it.</p>
 
     <h2>After installation</h2>
     <p>Packages do not start the daemon automatically. Review <code>/etc/cat4igp/client.toml</code>, start the service, and enroll using a trusted bundle from your operator. See the <a href="https://github.com/BadAimWeeb/cat4igp#install-the-client">installation guide</a>.</p>
